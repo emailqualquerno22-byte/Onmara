@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IA Autônoma no Brasil - 2026 -->
+<!-- Representação visual conceitual -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Fundo gradiente -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+  
+  <!-- Title -->
+  <text x="400" y="40" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="24" font-weight="bold">
+    IA Autônoma no Brasil - 2026
+  </text>
+  <text x="400" y="65" text-anchor="middle" fill="#cccccc" font-family="Arial" font-size="14">
+    Modelos: DeepSeek V4, MiniMax M3, GROK-3, Ox Alpha
+  </text>
+  
+  <!-- Brain/Network Center -->
+  <g id="center-node" transform="translate(400,300)">
+    <!-- Pulsing circles -->
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#00ffff" stroke-width="2" filter="url(#glow)">
+      <animate attributeName="r" values="60;70;60" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.8;0.2;0.8" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Inner connections -->
+    <circle cx="0" cy="0" r="8" fill="#00ffff"/>
+    <line x1="-40" y1="-30" x2="40" y2="30" stroke="#00ffff" stroke-width="1.5"/>
+    <line x1="40" y1="-30" x2="-40" y2="30" stroke="#00ffff" stroke-width="1.5"/>
+    <line x1="0" y1="-50" x2="0" y2="50" stroke="#00ffff" stroke-width="1.5"/>
+  </g>
+  
+  <!-- Connection lines to applications -->
+  <line x1="400" y1="300" x2="200" y2="150" stroke="#ff6b6b" stroke-width="3" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" values="0;10" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <line x1="400" y1="300" x2="600" y2="150" stroke="#51cf66" stroke-width="3" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" values="0;10" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <line x1="400" y1="300" x2="200" y2="450" stroke="#339af0" stroke-width="3" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" values="0;10" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <line x1="400" y1="300" x2="600" y2="450" stroke="#ffd43b" stroke-width="3" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" values="0;10" dur="1s" repeatCount="indefinite"/>
+  </line>
+  
+  <!-- Application Nodes -->
+  <!-- Finance -->
+  <g transform="translate(200,150)">
+    <circle cx="0" cy="0" r="25" fill="#ff6b6b" filter="url(#glow)"/>
+    <text x="0" y="35" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="12">Fintech</text>
+    <text x="0" y="50" text-anchor="middle" fill="#ff6b6b" font-family="Arial" font-size="10">Pix/IA</text>
+  </g>
+  
+  <!-- Health -->
+  <g transform="translate(600,150)">
+    <circle cx="0" cy="0" r="25" fill="#51cf66" filter="url(#glow)"/>
+    <text x="0" y="35" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="12">Saúde</text>
+    <text x="0" y="50" text-anchor="middle" fill="#51cf66" font-family="Arial" font-size="10">Triagem/92%</text>
+  </g>
+  
+  <!-- Agriculture -->
+  <g transform="translate(200,450)">
+    <circle cx="0" cy="0" r="25" fill="#339af0" filter="url(#glow)"/>
+    <text x="0" y="35" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="12">Agro</text>
+    <text x="0" y="50" text-anchor="middle" fill="#339af0" font-family="Arial" font-size="10">94% eficiência</text>
+  </g>
+  
+  <!-- Logistics -->
+  <g transform="translate(600,450)">
+    <circle cx="0" cy="0" r="25" fill="#ffd43b" filter="url(#glow)"/>
+    <text x="0" y="35" text-anchor="middle" fill="#1a1a2e" font-family="Arial" font-size="12">Logística</text>
+    <text x="0" y="50" text-anchor="middle" fill="#ffd43b" font-family="Arial" font-size="10">Autônoma</text>
+  </g>
+  
+  <!-- Brazil shape (simplified) -->
+  <path d="M150,280 Q200,250 250,290 Q300,310 350,280 Q400,260 450,290 Q500,310 550,280 Q600,270 650,300" 
+        fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.3"/>
+  
+  <!-- Stats background -->
+  <rect x="50" y="500" width="700" height="80" fill="#0f3460" rx="10" opacity="0.5"/>
+  
+  <!-- Stats -->
+  <text x="100" y="525" fill="#51cf66" font-family="Arial" font-size="14">✓ Pix: 300M+/dia</text>
+  <text x="100" y="545" fill="#51cf66" font-family="Arial" font-size="14">✓ Saúde: 92% precisão</text>
+  <text x="350" y="525" fill="#339af0" font-family="Arial" font-size="14">✓ Agro: 94% eficiência</text>
+  <text x="350" y="545" fill="#339af0" font-family="Arial" font-size="14">✓ Chatbots: 85% autônomos</text>
+  <text x="600" y="525" fill="#ffd43b" font-family="Arial" font-size="14">✓ Logística: 200k rotas/dia</text>
+  <text x="600" y="545" fill="#ffd43b" font-family="Arial" font-size="14">✓ Visão: 300M análises</text>
+  
+  <!-- Data flow indicators -->
+  <circle cx="400" cy="100" r="3" fill="#00ffff" opacity="0.8">
+    <animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="150" cy="400" r="2" fill="#ff6b6b" opacity="0.7">
+    <animate attributeName="r" values="2;5;2" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="200" r="2" fill="#51cf66" opacity="0.7">
+    <animate attributeName="r" values="2;4;2" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
